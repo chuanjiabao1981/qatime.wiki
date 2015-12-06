@@ -1,0 +1,3 @@
+* last_operator和last_handle_at没有直接的关联关系
+* last_operator：最后一个对对象进行操作操作的人
+* last_handle_at：最后对对象进行handle的时间
