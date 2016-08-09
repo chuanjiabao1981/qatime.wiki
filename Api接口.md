@@ -8,17 +8,17 @@
 curl -X GET --header 'Accept: application/json' --header 'Remember-Token: remember_token' 'http://qatime.cn/api/v1/live_studio/teachers/1/courses/full?page=1'
 ```
 ## 请求参数
-#### header参数
-heander参数用于认证授权,比如Remember-Token
+### Header参数
+Heander参数用于认证授权,比如```Remember-Token```
 
-#### path参数
-path参数是放在path中的参数,比如```/api/v1/live_studio/teachers/:teacher_id/courses/full?page=1```中的```teacher_id```
+### Path参数
+Path参数是放在path中的参数,比如```/api/v1/live_studio/teachers/:teacher_id/courses/full?page=1```中的```teacher_id```
 
-#### query参数
-query参数是放在?后面的参数,比如```/api/v1/live_studio/teachers/:teacher_id/courses/full?page=1```中的```page```
+### Query参数
+Query参数是放在?后面的参数,比如```/api/v1/live_studio/teachers/:teacher_id/courses/full?page=1```中的```page```
 
-#### form参数
-form参数用于post请求
+### Form参数
+Form参数用于POST请求
 
 ## 返回结果
 请求结果以json格式返回,返回数据包含```status```字段
@@ -45,10 +45,30 @@ form参数用于post请求
 
 #### 错误返回
 错误结果包含```error```字段,```error```中包含错误代码```code```和错误消息```msg```
+例如：
+```
+{
+  "status": 0,
+  "error": {
+    "code": 1002,
+    "msg": "授权过期，请重新登录"
+  }
+}
+```
+
 [错误代码](#错误代码)
 
 ## 用户登录
 
+## 错误代码
+* 1001 用户未登录
+* 1002 授权过期
+* 1003 没有权限访问
+* 1004 客户端版本过低
+* 1005 不支持的客户端
+* 2001 参数错误
+* 3001 找不到资源
+* 9999 服务器错误
 
 ## 接口列表
 [查看接口列表](http://testing.qatime.cn/doc) 
