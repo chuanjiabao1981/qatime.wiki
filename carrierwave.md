@@ -1,3 +1,5 @@
+carrierwave新增version要执行的脚本
+Recreate and reprocess your files stored
 https://github.com/carrierwaveuploader/carrierwave/wiki/How-to:-Recreate-and-reprocess-your-files-stored-on-fog
 
 ```ruby
